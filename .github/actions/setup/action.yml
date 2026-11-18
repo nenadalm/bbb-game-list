@@ -3,6 +3,10 @@ name: setup
 runs:
   using: composite
   steps:
+    - run: |
+        echo "OPENCV_VERSION=4.x" >> $GITHUB_ENV
+        echo "OPENCV_RELEASE=2" >> $GITHUB_ENV
+      shell: bash
     - uses: actions/setup-java@v6
       with:
         distribution: 'temurin'
@@ -16,3 +20,19 @@ runs:
         key: "${{ runner.os }}-maven-${{ hashFiles('*/deps.edn') }}"
         restore-keys: |
           ${{ runner.os }}-maven-
+    - uses: actions/cache@v6
+      id: opencv-cache
+      with:
+        path: |
+          importer/target/opencv/build/bin
+          importer/target/opencv/build/lib
+        key: "${{ runner.os }}-${{ runner.arch }}-opencv-${{ env.OPENCV_VERSION }}-${{ env.OPENCV_RELEASE }}"
+    - if: steps.opencv-cache.outputs.cache-hit != 'true'
+      run: |
+        sudo apt update
+        sudo apt install --yes cmake build-essential libc6-dev libavif-dev
+      shell: bash
+    - if: steps.opencv-cache.outputs.cache-hit != 'true'
+      run: clojure -T:build build
+      shell: bash
+      working-directory: 'importer/'

@@ -21,6 +21,9 @@ jobs:
           echo "month=$(date +%Y-%m)" >> $GITHUB_OUTPUT
           echo "day=$(date +%d)" >> $GITHUB_OUTPUT
         shell: bash
+      - run: |
+          sudo apt update
+          sudo apt install --yes libavif16
       - name: Create projects data
         env:
           GOOGLE_SERVICE_ACCOUNT_EMAIL: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_EMAIL }}
@@ -28,7 +31,7 @@ jobs:
           BGG_TOKEN: ${{ secrets.BGG_TOKEN }}
         run: |
           cd importer
-          clojure -X app.core/create-projects-data
+          clojure -X:opencv app.core/create-projects-data
       - name: Upload project data
         uses: actions/upload-artifact@v7
         with:
@@ -62,12 +65,15 @@ jobs:
           key: "url-${{ steps.get-month.outputs.month }}-${{ steps.get-month.outputs.day }}"
           restore-keys: |
             url-${{ steps.get-month.outputs.month }}-
+      - run: |
+          sudo apt update
+          sudo apt install --yes libavif16
       - name: Create data from project data
         env:
           BGG_TOKEN: ${{ secrets.BGG_TOKEN }}
         run: |
           cd importer/
-          clojure -X app.core/create-data-from-projects-data
+          clojure -X:opencv app.core/create-data-from-projects-data
       - uses: actions/cache/save@v6
         if: always() && steps.url-cache-restore.outputs.cache-hit != 'true'
         with:

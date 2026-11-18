@@ -10,4 +10,7 @@
  {:cljfmt {:extra-deps {cljfmt/cljfmt {:mvn/version "0.9.2"}}
            :main-opts ["-m" "cljfmt.main"]}
   :clj-kondo {:extra-deps {clj-kondo/clj-kondo {:mvn/version "2026.08.04"}}
-              :main-opts ["-m" "clj-kondo.main" "--lint" "src"]}}}
+              :main-opts ["-m" "clj-kondo.main" "--lint" "src"]}
+  :build {:ns-default build}
+  :opencv {:jvm-opts ["-Djava.library.path=target/opencv/build/lib"]
+           :extra-deps {org.opencv/opencv {:local/root "target/opencv/build/bin/opencv-4150.jar"}}}}}

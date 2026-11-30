@@ -92,7 +92,7 @@
                              #uuid "3a1acd2a-f48b-3114-b132-42b7b94aa4eb",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 5.9,
+                             :com.boardgamegeek.boardgame/rating 5.8,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2883,
@@ -518,6 +518,10 @@
                                                                 2041,
                                                                 :name
                                                                 "Open Drafting"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2876,
+                                                                :name
+                                                                "Race"}
                                    #:com.boardgamegeek.mechanic{:id
                                                                 2004,
                                                                 :name
@@ -5337,7 +5341,7 @@
                              :com.boardgamegeek.boardgame/id "129622",
                              :game/name "Love Letter",
                              :com.boardgamegeek.boardgame/thumbnail
-                             "https://cf.geekdo-images.com/JT_06u5Eung6jueDM3kvpA__small/img/VUGQpV9kneYLvkYYk24dxWWxtjI=/fit-in/200x150/filters:strip_icc()/pic9868049.jpg"},
+                             "https://cf.geekdo-images.com/T1ltXwapFUtghS9A7_tf4g__small/img/GtNX7gCmGpw39Tr6JApWC3Aga5U=/fit-in/200x150/filters:strip_icc()/pic1401448.jpg"},
                             #uuid "ecabdb2b-0d38-3023-8e58-722ef484f8df"
                             {:game/id
                              #uuid "ecabdb2b-0d38-3023-8e58-722ef484f8df",
@@ -5497,7 +5501,7 @@
                              #uuid "e5cc9d31-4feb-3988-8c9a-202440c42a30",
                              :com.boardgamegeek.boardgame/min-players
                              1,
-                             :com.boardgamegeek.boardgame/rating 7.5,
+                             :com.boardgamegeek.boardgame/rating 7.8,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2023,
@@ -6348,7 +6352,7 @@
                              #uuid "c12fca96-7aa8-3f4d-a67f-2f1e11a04b36",
                              :com.boardgamegeek.boardgame/min-players
                              1,
-                             :com.boardgamegeek.boardgame/rating 8.0,
+                             :com.boardgamegeek.boardgame/rating 7.9,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2875,
@@ -7126,6 +7130,10 @@
                                                                 :name
                                                                 "Hand Management"}
                                    #:com.boardgamegeek.mechanic{:id
+                                                                3144,
+                                                                :name
+                                                                "Lane Battler"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 3099,
                                                                 :name
                                                                 "Multi-Use Cards"}
@@ -7512,6 +7520,10 @@
                              :com.boardgamegeek.boardgame/rating 8.1,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
+                                                                2840,
+                                                                :name
+                                                                "Action / Event"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2001,
                                                                 :name
                                                                 "Action Points"}
@@ -9958,7 +9970,7 @@
                              #uuid "c8723cfb-be9d-38f8-988a-32187f5e718f",
                              :com.boardgamegeek.boardgame/min-players
                              1,
-                             :com.boardgamegeek.boardgame/rating 7.6,
+                             :com.boardgamegeek.boardgame/rating 7.5,
                              :name "Tos přehnal! Česko",
                              :com.boardgamegeek.boardgame/categories
                              (list #:com.boardgamegeek.category{:id
@@ -11882,12 +11894,12 @@
                              #uuid "6e70d710-37e8-3fb7-be6b-83bb2fbf3d8d"
                              #uuid "c1904e0a-a2d8-3f44-a56e-baac5c91cbe8"
                              #uuid "270a53b8-caba-3721-8ecd-a69ccdb2859a"
+                             #uuid "3a1acd2a-f48b-3114-b132-42b7b94aa4eb"
                              #uuid "8a0fc606-e72c-3657-85fb-d5d52136d558"
                              #uuid "5915a81b-221d-3aa3-a64a-78a9a04a1200"
                              #uuid "88ebc129-6fd2-34e1-9c56-e508af43b2f6"
                              #uuid "e3702a54-4e75-3339-81e4-0c6790c8f1f9"
                              #uuid "c5419794-461c-31ab-8dea-327b50e6dc6d"
-                             #uuid "3a1acd2a-f48b-3114-b132-42b7b94aa4eb"
                              #uuid "6e8ce4f2-3cc4-37b8-9002-721e44843aaf"
                              #uuid "d49ea6b7-b760-3362-964f-f330376722fb"
                              #uuid "cc6dacc2-e35e-3eab-9e8e-8b9c0cfe41d5"
@@ -12011,30 +12023,30 @@
                              #uuid "7b1d9fe4-27bb-3db5-af9b-89f0785afc59"
                              #uuid "a65ce563-d2b5-36bf-be16-88b3003de143"
                              #uuid "24a04d97-a632-349a-b9b1-bb49af1a096a"
-                             #uuid "e5cc9d31-4feb-3988-8c9a-202440c42a30"
                              #uuid "d5380d3b-56d5-3783-a863-1af12c39f5c7"
                              #uuid "26c546c9-d25c-3085-9e63-aa090a52188e"
                              #uuid "1b0f0b66-d0a1-3f17-8263-f4be9efdf368"
                              #uuid "90a300ed-ea38-3514-b744-0c43440fa4b3"
+                             #uuid "c8723cfb-be9d-38f8-988a-32187f5e718f"
                              #uuid "9942992c-23b9-35e6-a688-836ffb7cdba7"
                              #uuid "b56042e9-01fb-33c7-bbb8-e632358c5c90"
                              #uuid "374e6f87-7fb2-320e-be20-6ff4862ec4f4"
                              #uuid "0070b6cf-8144-303d-9172-acada2b035df"
-                             #uuid "c8723cfb-be9d-38f8-988a-32187f5e718f"
                              #uuid "6a821d05-2536-35a2-bf40-06751951815c"
                              #uuid "1713679a-10c3-3433-98c7-5fc9654c7e7f"
                              #uuid "582d2648-b634-3370-a31e-bef979dab3f3"
                              #uuid "805bace7-4667-3eb1-b90b-d680cd215d97"
                              #uuid "28bfd12a-29c7-3b1c-b3b9-2e241ba98ee5"
                              #uuid "ec36581d-580f-3030-bdd7-9bf6d6ef5c92"
+                             #uuid "e5cc9d31-4feb-3988-8c9a-202440c42a30"
                              #uuid "79e6c904-6b30-30a8-92ac-f646dbf937aa"
                              #uuid "df5a0e36-0bb0-3167-a8e7-37380063c5bf"
                              #uuid "0528a1b6-794c-36e6-b433-b90c38ff0297"
+                             #uuid "c12fca96-7aa8-3f4d-a67f-2f1e11a04b36"
                              #uuid "ef26bb3d-8f42-3d2a-828e-f5fae7e6ec6a"
                              #uuid "21489cfd-6859-3a26-9603-e63a04e4e720"
                              #uuid "b0b02d32-e7f3-348e-96ca-05a08f334a1c"
                              #uuid "b5506cea-f5ca-30d1-8606-95798babb8fb"
-                             #uuid "c12fca96-7aa8-3f4d-a67f-2f1e11a04b36"
                              #uuid "0071dfa9-ec41-35e2-befc-ecbe183ff272"
                              #uuid "a15b2b97-5bec-3e8c-b15e-9bf80e0ef661"
                              #uuid "fa03eb68-8ad8-3a1d-b593-d33dabd89bad"

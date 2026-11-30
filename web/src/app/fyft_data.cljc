@@ -406,7 +406,7 @@
                              :languages ["en"],
                              :game/name "Arcs",
                              :com.boardgamegeek.boardgame/thumbnail
-                             nil},
+                             "https://cf.geekdo-images.com/g9TlY_e-lRG2HsXOsBMG4w__small/img/0oOas7_3si5VYdxPvn5dGhkWE08=/fit-in/200x150/filters:strip_icc()/pic9944474.png"},
                             #uuid "b4f41567-772b-3138-88ba-70d5964ad01b"
                             {:game/id
                              #uuid "b4f41567-772b-3138-88ba-70d5964ad01b",
@@ -1991,6 +1991,10 @@
                                                                 :name
                                                                 "Push Your Luck"}
                                    #:com.boardgamegeek.mechanic{:id
+                                                                3141,
+                                                                :name
+                                                                "Retirement"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2035,
                                                                 :name
                                                                 "Roll / Spin and Move"}
@@ -3352,7 +3356,7 @@
                              :languages ["cs"],
                              :game/name "Love Letter",
                              :com.boardgamegeek.boardgame/thumbnail
-                             "https://cf.geekdo-images.com/JT_06u5Eung6jueDM3kvpA__small/img/VUGQpV9kneYLvkYYk24dxWWxtjI=/fit-in/200x150/filters:strip_icc()/pic9868049.jpg"},
+                             "https://cf.geekdo-images.com/T1ltXwapFUtghS9A7_tf4g__small/img/GtNX7gCmGpw39Tr6JApWC3Aga5U=/fit-in/200x150/filters:strip_icc()/pic1401448.jpg"},
                             #uuid "d8ac8dc4-6760-3f12-96c2-e3420b291781"
                             {:game/id
                              #uuid "d8ac8dc4-6760-3f12-96c2-e3420b291781",
@@ -4329,6 +4333,10 @@
                              :com.boardgamegeek.boardgame/rating 8.1,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
+                                                                2840,
+                                                                :name
+                                                                "Action / Event"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2001,
                                                                 :name
                                                                 "Action Points"}
@@ -5209,7 +5217,7 @@
                              #uuid "249d39f7-a5f3-3211-872d-b2ef71a7b196",
                              :com.boardgamegeek.boardgame/min-players
                              1,
-                             :com.boardgamegeek.boardgame/rating 7.7,
+                             :com.boardgamegeek.boardgame/rating 7.8,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2072,
@@ -7196,9 +7204,9 @@
                              #uuid "43771435-28f6-3221-b49b-19e26d73c06f"
                              #uuid "0c3a8fae-f097-3fe9-aa64-571168a583e4"
                              #uuid "f34c07d8-a2a8-3a10-8e63-5059a3e9e35c"
-                             #uuid "249d39f7-a5f3-3211-872d-b2ef71a7b196"
                              #uuid "99060139-4d5e-36c5-9110-0c35b80fc62b"
                              #uuid "b4f41567-772b-3138-88ba-70d5964ad01b"
+                             #uuid "249d39f7-a5f3-3211-872d-b2ef71a7b196"
                              #uuid "54c50c24-6cf7-35b1-9966-0eddfdef2895"
                              #uuid "c180dcbb-f5dd-3cdf-acb3-dfe83bc594ec"
                              #uuid "e9d7e4f3-6f6a-3f9d-9321-3e41aeda168a"

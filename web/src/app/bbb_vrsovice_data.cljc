@@ -1269,6 +1269,10 @@
                                                                 :name
                                                                 "Open Drafting"}
                                    #:com.boardgamegeek.mechanic{:id
+                                                                2876,
+                                                                :name
+                                                                "Race"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2004,
                                                                 :name
                                                                 "Set Collection"}
@@ -3936,6 +3940,10 @@
                                                                 :name
                                                                 "Contracts"}
                                    #:com.boardgamegeek.mechanic{:id
+                                                                2987,
+                                                                :name
+                                                                "Hidden Victory Points"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2953,
                                                                 :name
                                                                 "Programmed Movement"}
@@ -6528,7 +6536,11 @@
                                    #:com.boardgamegeek.category{:id
                                                                 1030,
                                                                 :name
-                                                                "Party Game"}),
+                                                                "Party Game"}
+                                   #:com.boardgamegeek.category{:id
+                                                                1037,
+                                                                :name
+                                                                "Real-time"}),
                              :com.boardgamegeek.boardgame/max-play-time
                              20,
                              :com.boardgamegeek.boardgame/max-players
@@ -6983,7 +6995,7 @@
                              :com.boardgamegeek.boardgame/id "5451",
                              :game/name "Hanafuda",
                              :com.boardgamegeek.boardgame/thumbnail
-                             "https://cf.geekdo-images.com/GfBu7Yk8CsKM50GclSNx8A__small/img/OEBT1R88KJBF6ow2sB8ZYw063lA=/fit-in/200x150/filters:strip_icc()/pic2649408.jpg"},
+                             "https://cf.geekdo-images.com/76LeBh-E-f1nh5B5DwrtFA__small/img/QSztXfO0PaJSWv_6McNHhzscIww=/fit-in/200x150/filters:strip_icc()/pic6906777.png"},
                             #uuid "429cb75a-ed13-34b1-b322-337be61f6aea"
                             {:game/id
                              #uuid "429cb75a-ed13-34b1-b322-337be61f6aea",
@@ -8244,7 +8256,7 @@
                              #uuid "a5d7ddea-2e79-3a0f-b248-95af3f6223d4",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 6.0,
+                             :com.boardgamegeek.boardgame/rating 6.1,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2040,
@@ -8280,7 +8292,7 @@
                              #uuid "f18187e7-f398-32f0-b73e-625e848d8333",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 5.9,
+                             :com.boardgamegeek.boardgame/rating 6.0,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2040,
@@ -8952,7 +8964,7 @@
                              #uuid "40ff6344-d899-3b32-b854-07ebb0c8b6b6",
                              :com.boardgamegeek.boardgame/min-players
                              1,
-                             :com.boardgamegeek.boardgame/rating 6.8,
+                             :com.boardgamegeek.boardgame/rating 6.9,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2072,
@@ -9208,7 +9220,7 @@
                              #uuid "b934a68e-f1d0-3352-b170-afb9fa2103da",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 6.6,
+                             :com.boardgamegeek.boardgame/rating 6.7,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 3001,
@@ -9296,7 +9308,7 @@
                              #uuid "c670372a-e2cc-3f7f-9a9c-49cde771b451",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 7.0,
+                             :com.boardgamegeek.boardgame/rating 6.9,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2080,
@@ -9967,6 +9979,10 @@
                                                                 2040,
                                                                 :name
                                                                 "Hand Management"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                3144,
+                                                                :name
+                                                                "Lane Battler"}
                                    #:com.boardgamegeek.mechanic{:id
                                                                 2981,
                                                                 :name
@@ -13921,6 +13937,10 @@
                              :com.boardgamegeek.boardgame/rating 8.1,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
+                                                                2840,
+                                                                :name
+                                                                "Action / Event"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2001,
                                                                 :name
                                                                 "Action Points"}
@@ -17079,7 +17099,7 @@
                              #uuid "8415f780-3446-341d-a1f0-cedac976c5bf",
                              :com.boardgamegeek.boardgame/min-players
                              1,
-                             :com.boardgamegeek.boardgame/rating 7.1,
+                             :com.boardgamegeek.boardgame/rating 7.0,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2072,
@@ -18048,9 +18068,9 @@
                              :game/name "The Mind",
                              :com.boardgamegeek.boardgame/thumbnail
                              "https://cf.geekdo-images.com/q_JGK291hrhnhiRB0667oA__small/img/PUrzEmTo5kOcK5BOb4cbOOcH86I=/fit-in/200x150/filters:strip_icc()/pic3979766.png"},
-                            #uuid "e80adb4d-560e-3aae-92aa-7bc4c4a38da1"
+                            #uuid "3e0d5a35-e153-39b0-9945-a93144a31d97"
                             {:game/id
-                             #uuid "e80adb4d-560e-3aae-92aa-7bc4c4a38da1",
+                             #uuid "3e0d5a35-e153-39b0-9945-a93144a31d97",
                              :com.boardgamegeek.boardgame/min-players
                              1,
                              :com.boardgamegeek.boardgame/rating 7.1,
@@ -18101,9 +18121,9 @@
                              60,
                              :com.boardgamegeek.boardgame/id "72321",
                              :languages ["en"],
-                             :game/name "The Networks: Primetime",
+                             :game/name "The Networks",
                              :com.boardgamegeek.boardgame/thumbnail
-                             "https://cf.geekdo-images.com/xPHK8C_sFDPC3krIuIJR5w__small/img/C5QCyEpjADbC-8JgtE3Ia3z0xDk=/fit-in/200x150/filters:strip_icc()/pic9204771.jpg"},
+                             "https://cf.geekdo-images.com/3Mjt1-JxuXV_hamkypi0mw__small/img/5KiCIZrcPJ6AkX9FJb0E2RGxM3Y=/fit-in/200x150/filters:strip_icc()/pic2896170.jpg"},
                             #uuid "4c229496-53e3-3b6c-8a5e-3aeeb0bfa53e"
                             {:game/id
                              #uuid "4c229496-53e3-3b6c-8a5e-3aeeb0bfa53e",
@@ -18618,7 +18638,7 @@
                              #uuid "f3f1fedb-8b4b-34db-9549-d8e205c09bc9",
                              :com.boardgamegeek.boardgame/min-players
                              1,
-                             :com.boardgamegeek.boardgame/rating 7.8,
+                             :com.boardgamegeek.boardgame/rating 7.9,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2838,
@@ -19193,13 +19213,13 @@
                              :languages ["en"],
                              :game/name "Travel Blog",
                              :com.boardgamegeek.boardgame/thumbnail
-                             "https://cf.geekdo-images.com/27C6AQuavG-aK_HFpVcM-Q__small/img/4tSJTgkuCdo_k3Rj1yt5e7JLa0c=/fit-in/200x150/filters:strip_icc()/pic825445.jpg"},
+                             "https://cf.geekdo-images.com/HawWlVJQ1QHoBVWiE-VnHg__small/img/nSTMzl-03iqMGyuLKq1mcVBWZnY=/fit-in/200x150/filters:strip_icc()/pic830929.jpg"},
                             #uuid "f4afb893-6f91-3389-8606-9c088ff6ea75"
                             {:game/id
                              #uuid "f4afb893-6f91-3389-8606-9c088ff6ea75",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 6.6,
+                             :com.boardgamegeek.boardgame/rating 6.5,
                              :name "Tricks and the Phantom",
                              :com.boardgamegeek.boardgame/categories
                              (list #:com.boardgamegeek.category{:id
@@ -20375,7 +20395,7 @@
                              #uuid "ec9a79c1-8253-3d39-9f07-8382ba20e59f",
                              :com.boardgamegeek.boardgame/min-players
                              3,
-                             :com.boardgamegeek.boardgame/rating 5.1,
+                             :com.boardgamegeek.boardgame/rating 5.0,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2040,
@@ -21541,7 +21561,7 @@
                              #uuid "d8b44a4f-28ae-353d-adeb-b3fd26fc143b"
                              #uuid "5cf82140-5ac1-32d4-a0fb-0cdc0068e8b4"
                              #uuid "134c5416-16b9-3118-a547-774f6df7bbcd"
-                             #uuid "e80adb4d-560e-3aae-92aa-7bc4c4a38da1"
+                             #uuid "3e0d5a35-e153-39b0-9945-a93144a31d97"
                              #uuid "4c229496-53e3-3b6c-8a5e-3aeeb0bfa53e"
                              #uuid "d6175495-c80f-347a-992b-592840105369"
                              #uuid "ebb89386-c539-37db-b4a7-972b931256f7"
@@ -21628,9 +21648,9 @@
                              #uuid "bbf27490-0928-3ada-8589-e585a15b22ad"
                              #uuid "3a47e770-d479-3cdb-aa0d-ca26c7430b90"
                              #uuid "35474b73-b019-37a7-b3d6-ee8eb6df3f8c"
+                             #uuid "ec9a79c1-8253-3d39-9f07-8382ba20e59f"
                              #uuid "65b397da-a4ad-3880-b821-4f6f9d01cac1"
                              #uuid "e369d9fd-2ab5-3455-9298-16db19e37fd4"
-                             #uuid "ec9a79c1-8253-3d39-9f07-8382ba20e59f"
                              #uuid "a50724cb-3531-3514-9719-1b72a49fdfdd"
                              #uuid "ac161529-27b0-3644-a62e-947c4bc4aa32"
                              #uuid "32288419-57f9-3b53-a2df-4b3393930c5a"
@@ -21664,7 +21684,6 @@
                              #uuid "09d56d54-8ac5-3230-a988-aa448e7b1670"
                              #uuid "4a210b03-8a44-3d9a-9d31-775480bebeb4"
                              #uuid "984c20a2-ad28-3167-b8ae-fcef61acbced"
-                             #uuid "f18187e7-f398-32f0-b73e-625e848d8333"
                              #uuid "8f095fa5-610f-38ba-ab4b-a021d62ad3f2"
                              #uuid "6e8ce4f2-3cc4-37b8-9002-721e44843aaf"
                              #uuid "011b787a-f4c9-33cb-84cd-b12b2a7ec721"
@@ -21673,7 +21692,7 @@
                              #uuid "cbab4917-4fb3-321b-a0c6-47d82289015e"
                              #uuid "18df1853-71ac-3a9d-8686-60a594c41fa7"
                              #uuid "71f91e12-ab77-3da3-8a39-063650e3b2e7"
-                             #uuid "a5d7ddea-2e79-3a0f-b248-95af3f6223d4"
+                             #uuid "f18187e7-f398-32f0-b73e-625e848d8333"
                              #uuid "17feb8e6-7b23-3046-8a68-3db7726627da"
                              #uuid "3a5ef90f-d1e4-33da-a92a-7c9ff5227c38"
                              #uuid "bb7745e6-fe51-351f-843c-5012bd13d334"
@@ -21681,6 +21700,7 @@
                              #uuid "165261a9-0183-3e53-be82-ccc197c354b8"
                              #uuid "68cea2b4-9ca7-3e26-a125-07d2663c3ae5"
                              #uuid "6a8dc11a-fcae-3e14-ae36-50d5f4599f7e"
+                             #uuid "a5d7ddea-2e79-3a0f-b248-95af3f6223d4"
                              #uuid "5e26dbae-a7e1-30b8-980e-fb1487fab4a0"
                              #uuid "52bfe89c-73d9-3a87-b498-188a2e2f101b"
                              #uuid "8acfd5b8-b774-39c4-a04c-29420e5631c0"
@@ -21758,6 +21778,7 @@
                              #uuid "6fe19369-f217-3b8c-a477-7fca8a743df4"
                              #uuid "d2d5cb9d-1faa-3a1e-9c8b-0175fdae6604"
                              #uuid "6bdd63a2-940d-3e46-a254-30ccff2b0d49"
+                             #uuid "f4afb893-6f91-3389-8606-9c088ff6ea75"
                              #uuid "d8208510-3230-3cfc-b418-3410ca63670d"
                              #uuid "e6dba845-2869-302a-b70a-72915f3011a2"
                              #uuid "ab07ed3f-4a9f-3582-bb24-94f348634acb"
@@ -21771,7 +21792,6 @@
                              #uuid "b785502c-5be5-3096-9497-e85ec5bf7293"
                              #uuid "d9ff8a5f-72de-3a40-99bd-301e426485bd"
                              #uuid "cd7ef35f-d987-38bd-b123-4270688637ad"
-                             #uuid "b934a68e-f1d0-3352-b170-afb9fa2103da"
                              #uuid "88465ed6-c98e-3695-9106-84b5a779bebc"
                              #uuid "aef4fda2-ed5b-3868-9fb4-a2b6bca2e8bb"
                              #uuid "ccb76e02-75c8-3c47-b15c-965e56313bd2"
@@ -21783,7 +21803,6 @@
                              #uuid "cd9b3130-0865-3759-962d-9c3eab8d03f4"
                              #uuid "a3b26383-bee2-3c93-996b-c5fc83f12b68"
                              #uuid "163a099c-29ca-3b37-8d62-091a6c0f1149"
-                             #uuid "f4afb893-6f91-3389-8606-9c088ff6ea75"
                              #uuid "89e7d319-ef83-3fca-bdfb-bbfb7ea8b1e3"
                              #uuid "2e3b07bd-7c5c-30e9-8f37-a2597897ab96"
                              #uuid "d16c21f3-2311-301f-961f-893154326362"
@@ -21798,6 +21817,7 @@
                              #uuid "b89d6bd4-4fd0-321f-85a1-f829a425f0c9"
                              #uuid "04117693-97a0-3890-a084-9cf9b13620dd"
                              #uuid "a2008070-14f7-3ef4-b245-e2d68cc00b65"
+                             #uuid "b934a68e-f1d0-3352-b170-afb9fa2103da"
                              #uuid "bf872173-47bf-3140-9c89-3a8fe3e8fdea"
                              #uuid "314a8106-847d-3cbb-babe-a36b8ee15564"
                              #uuid "bc7cf3e6-fca5-3e22-a79e-bb8ec4d5867a"
@@ -21821,7 +21841,6 @@
                              #uuid "bb5ad3ec-e05e-333a-8a48-44a1e6bc0283"
                              #uuid "3b80595a-c71d-32b0-835a-c1d26c74b74f"
                              #uuid "97b52c4a-e93f-3ce8-b62f-60f30b492701"
-                             #uuid "40ff6344-d899-3b32-b854-07ebb0c8b6b6"
                              #uuid "8ce06ee2-adee-34f3-aba8-d11632b5bdb2"
                              #uuid "c8421b97-0ee5-3772-8e2e-469e6ae25545"
                              #uuid "d329373e-c6d7-31fd-bede-9a10daa7d237"
@@ -21848,6 +21867,8 @@
                              #uuid "2ae0b465-7518-347a-9c16-13427f39b9be"
                              #uuid "1b2a1ef5-4042-3ba6-826b-7d8fe796f7ba"
                              #uuid "22b3df14-e100-33a6-a098-e396cb523d6a"
+                             #uuid "40ff6344-d899-3b32-b854-07ebb0c8b6b6"
+                             #uuid "c670372a-e2cc-3f7f-9a9c-49cde771b451"
                              #uuid "0f670043-be4f-39e4-9be3-aa9cb0d6bd5e"
                              #uuid "e9261875-2cfa-39a4-84b7-17f7bf97c22a"
                              #uuid "17b41f7f-4de8-3fe3-be7f-91fc18e29b8a"
@@ -21872,7 +21893,6 @@
                              #uuid "25b621f7-7694-329c-b479-e84107f27b8c"
                              #uuid "71378f58-f047-3e02-b1ec-3fc4517c95ed"
                              #uuid "06f02042-ed2e-321d-8dfe-bcae21cb322e"
-                             #uuid "c670372a-e2cc-3f7f-9a9c-49cde771b451"
                              #uuid "a6480b1c-62dd-3ceb-9f94-fb57c823691e"
                              #uuid "b755730e-e213-3b2e-8031-c6800e3e5a06"
                              #uuid "fca4c654-eb32-38e1-bcaf-ff34fac77213"
@@ -21881,6 +21901,7 @@
                              #uuid "f5bfe35c-f64b-36c5-a059-ab7c52630a78"
                              #uuid "6c1f7ff8-38a7-36da-97a1-e81977744191"
                              #uuid "2c63539a-a2a5-3415-b3d7-89edc773ac8b"
+                             #uuid "8415f780-3446-341d-a1f0-cedac976c5bf"
                              #uuid "1f6abbcc-6aa7-3fbf-8c11-f5ea47b5cb4d"
                              #uuid "bf9bf9b2-2886-3710-a8cd-2ab56ce77646"
                              #uuid "d3618491-81dd-3a64-9350-03f0051fc678"
@@ -21910,10 +21931,9 @@
                              #uuid "b7ef96e9-33f1-3f65-9f90-b57a72f045bc"
                              #uuid "106facbb-305a-30f4-afe6-9fe69cfadbdc"
                              #uuid "313301c9-98e1-30e4-9325-e04b7d8820b3"
-                             #uuid "8415f780-3446-341d-a1f0-cedac976c5bf"
                              #uuid "27d7c429-d5af-3a2f-8c6d-a14c6c951d67"
                              #uuid "d8b44a4f-28ae-353d-adeb-b3fd26fc143b"
-                             #uuid "e80adb4d-560e-3aae-92aa-7bc4c4a38da1"
+                             #uuid "3e0d5a35-e153-39b0-9945-a93144a31d97"
                              #uuid "15f3d8ea-d060-3f55-a545-46198aa6f6e1"
                              #uuid "1bbd8f4e-66a7-3ca2-a3f8-d402fd2deca5"
                              #uuid "166381ed-c073-3e1e-94ac-8fbbfc0cdffd"
@@ -22023,12 +22043,12 @@
                              #uuid "a1711949-2505-3f44-824a-82de9d20148a"
                              #uuid "efc126d9-50ea-3cf6-97fd-6f8bc0ee7db8"
                              #uuid "76cd1156-774e-33f6-95aa-5bc8622b3b28"
-                             #uuid "f3f1fedb-8b4b-34db-9549-d8e205c09bc9"
                              #uuid "81c1c368-bf93-30c5-8b39-bc50b2d8b215"
                              #uuid "0b19c10a-bb77-3af8-aa4d-afff0d8b7fbe"
                              #uuid "31443f78-5552-3274-a24d-a8e1b221db5e"
                              #uuid "3980f7ea-079b-3741-a713-8494f6bcbb9a"
                              #uuid "9fa3f01d-ac6e-3690-9837-54da6c87150f"
+                             #uuid "f3f1fedb-8b4b-34db-9549-d8e205c09bc9"
                              #uuid "429cb75a-ed13-34b1-b322-337be61f6aea"
                              #uuid "2dda8937-82bf-3bda-9db8-cb336b0eb4b7"
                              #uuid "0071dfa9-ec41-35e2-befc-ecbe183ff272"
@@ -22122,7 +22142,7 @@
                              #uuid "f944b1ee-72e5-3ea8-832f-4eaf0dde6f09"
                              #uuid "820bcff2-c486-3e04-a228-09e01a255128"
                              #uuid "5cf82140-5ac1-32d4-a0fb-0cdc0068e8b4"
-                             #uuid "e80adb4d-560e-3aae-92aa-7bc4c4a38da1"
+                             #uuid "3e0d5a35-e153-39b0-9945-a93144a31d97"
                              #uuid "1d2864e5-c46d-3c17-b6d1-b2a73d160f0e"
                              #uuid "a3b26383-bee2-3c93-996b-c5fc83f12b68"
                              #uuid "f3f1fedb-8b4b-34db-9549-d8e205c09bc9"
@@ -22726,7 +22746,7 @@
                              #uuid "595f02eb-d247-3d88-95e4-06800f89e71a"
                              #uuid "ee251f41-b54c-3c3d-ad55-d9a6adef30ea"
                              #uuid "d8b44a4f-28ae-353d-adeb-b3fd26fc143b"
-                             #uuid "e80adb4d-560e-3aae-92aa-7bc4c4a38da1"
+                             #uuid "3e0d5a35-e153-39b0-9945-a93144a31d97"
                              #uuid "d6175495-c80f-347a-992b-592840105369"
                              #uuid "ebb89386-c539-37db-b4a7-972b931256f7"
                              #uuid "a3b26383-bee2-3c93-996b-c5fc83f12b68"
@@ -23311,7 +23331,7 @@
                              #uuid "76cd1156-774e-33f6-95aa-5bc8622b3b28"
                              #uuid "62326243-6ea0-3ce1-aef6-c1d285dbdc80"
                              #uuid "ee251f41-b54c-3c3d-ad55-d9a6adef30ea"
-                             #uuid "e80adb4d-560e-3aae-92aa-7bc4c4a38da1"
+                             #uuid "3e0d5a35-e153-39b0-9945-a93144a31d97"
                              #uuid "f3f1fedb-8b4b-34db-9549-d8e205c09bc9"
                              #uuid "1bbd8f4e-66a7-3ca2-a3f8-d402fd2deca5"
                              #uuid "acdfdd6a-1dc0-3bf7-bd55-84c332439dbb"
@@ -23729,7 +23749,7 @@
                              #uuid "a50724cb-3531-3514-9719-1b72a49fdfdd"
                              #uuid "76cd1156-774e-33f6-95aa-5bc8622b3b28"
                              #uuid "ee251f41-b54c-3c3d-ad55-d9a6adef30ea"
-                             #uuid "e80adb4d-560e-3aae-92aa-7bc4c4a38da1"
+                             #uuid "3e0d5a35-e153-39b0-9945-a93144a31d97"
                              #uuid "84c17578-5a41-3dea-840f-24d1faf7638a"
                              #uuid "1bbd8f4e-66a7-3ca2-a3f8-d402fd2deca5"
                              #uuid "81c1c368-bf93-30c5-8b39-bc50b2d8b215"

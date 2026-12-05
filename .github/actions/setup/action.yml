@@ -31,3 +31,4 @@ runs:
         key: "${{ runner.os }}-${{ runner.arch }}-opencv-${{ env.OPENCV_VERSION }}"
     - run: clojure -T:build build
       shell: bash
+      working-directory: 'importer/'

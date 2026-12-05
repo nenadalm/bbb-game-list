@@ -30,3 +30,4 @@ runs:
           importer/target/opencv/build/lib
         key: "${{ runner.os }}-${{ runner.arch }}-opencv-${{ env.OPENCV_VERSION }}"
     - run: clojure -T:build build
+      shell: bash

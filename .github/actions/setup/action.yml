@@ -5,6 +5,7 @@ runs:
   steps:
     - run: |
         echo "OPENCV_VERSION=4.x" >> $GITHUB_ENV
+      shell: bash
     - uses: actions/setup-java@v6
       with:
         distribution: 'temurin'
@@ -21,6 +22,7 @@ runs:
     - run: |
         apt update
         apt install --yes cmake build-essential libc6-dev
+      shell: bash
     - uses: actions/cache@v6
       with:
         path: |

@@ -15,10 +15,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
-      - name: Install opencv
-        run: |
-          sudo apt update
-          sudo apt install --no-install-recommends libopencv-java
       - name: Get month
         id: get-month
         run: |
@@ -32,7 +28,7 @@ jobs:
           BGG_TOKEN: ${{ secrets.BGG_TOKEN }}
         run: |
           cd importer
-          clojure -X:opencv-ubuntu app.core/create-projects-data
+          clojure -X:opencv app.core/create-projects-data
       - name: Upload project data
         uses: actions/upload-artifact@v7
         with:
@@ -66,16 +62,12 @@ jobs:
           key: "url-${{ steps.get-month.outputs.month }}-${{ steps.get-month.outputs.day }}"
           restore-keys: |
             url-${{ steps.get-month.outputs.month }}-
-      - name: Install opencv
-        run: |
-          sudo apt update
-          sudo apt install --no-install-recommends libopencv-java
       - name: Create data from project data
         env:
           BGG_TOKEN: ${{ secrets.BGG_TOKEN }}
         run: |
           cd importer/
-          clojure -X:opencv-ubuntu app.core/create-data-from-projects-data
+          clojure -X:opencv app.core/create-data-from-projects-data
       - uses: actions/cache/save@v6
         if: always() && steps.url-cache-restore.outputs.cache-hit != 'true'
         with:

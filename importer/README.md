@@ -4,8 +4,11 @@ Downloads game list from various sites and enriches it with data from https://bo
 
 ## requirements
 
+### Fedora
+
 ```shell
-dnf install --setopt=install_weak_deps=False opencv-java
+dnf install --setopt=install_weak_deps=False cmake libavif-devel
+clojure -T:build build
 ```
 
 ## Import data

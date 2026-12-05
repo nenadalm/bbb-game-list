@@ -11,7 +11,6 @@
            :main-opts ["-m" "cljfmt.main"]}
   :clj-kondo {:extra-deps {clj-kondo/clj-kondo {:mvn/version "2026.08.04"}}
               :main-opts ["-m" "clj-kondo.main" "--lint" "src"]}
-  :opencv-fedora {:jvm-opts ["-Djava.library.path=/usr/lib/java"]
-                  :extra-deps {org.opencv/opencv {:local/root "/usr/lib/java/opencv.jar"}}}
-  :opencv-ubuntu {:jvm-opts ["-Djava.library.path=/usr/lib/jni"]
-                  :extra-deps {org.opencv/opencv {:local/root "/usr/share/java/opencv.jar"}}}}}
+  :build {:ns-default build}
+  :opencv {:jvm-opts ["-Djava.library.path=target/opencv/build/lib"]
+           :extra-deps {org.opencv/opencv {:local/root "target/opencv/build/bin/opencv-4150.jar"}}}}}

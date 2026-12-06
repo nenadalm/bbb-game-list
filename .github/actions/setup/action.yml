@@ -20,16 +20,19 @@ runs:
         key: "${{ runner.os }}-maven-${{ hashFiles('*/deps.edn') }}"
         restore-keys: |
           ${{ runner.os }}-maven-
-    - run: |
-        sudo apt update
-        sudo apt install --yes cmake build-essential libc6-dev libavif-dev
-      shell: bash
     - uses: actions/cache@v6
+      id: opencv-cache
       with:
         path: |
           importer/target/opencv/build/bin
           importer/target/opencv/build/lib
         key: "${{ runner.os }}-${{ runner.arch }}-opencv-${{ env.OPENCV_VERSION }}-${{ env.OPENCV_RELEASE }}"
-    - run: clojure -T:build build
+    - if: steps.opencv-cache.outputs.cache-hit != 'true'
+      run: |
+        sudo apt update
+        sudo apt install --yes cmake build-essential libc6-dev libavif-dev
+      shell: bash
+    - if: steps.opencv-cache.outputs.cache-hit != 'true'
+      run: clojure -T:build build
       shell: bash
       working-directory: 'importer/'

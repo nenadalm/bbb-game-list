@@ -65,6 +65,9 @@ jobs:
           key: "url-${{ steps.get-month.outputs.month }}-${{ steps.get-month.outputs.day }}"
           restore-keys: |
             url-${{ steps.get-month.outputs.month }}-
+      - run: |
+          sudo apt update
+          sudo apt install --yes libavif16
       - name: Create data from project data
         env:
           BGG_TOKEN: ${{ secrets.BGG_TOKEN }}

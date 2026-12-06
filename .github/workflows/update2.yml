@@ -23,7 +23,7 @@ jobs:
         shell: bash
       - run: |
           sudo apt update
-          sudo apt install --yes libavif
+          sudo apt install --yes libavif16
       - name: Create projects data
         env:
           GOOGLE_SERVICE_ACCOUNT_EMAIL: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_EMAIL }}

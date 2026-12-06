@@ -1639,7 +1639,7 @@
                              #uuid "71313fc4-ebb3-34d2-88af-18aa927be782",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 5.1,
+                             :com.boardgamegeek.boardgame/rating 5.0,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2072,
@@ -5501,7 +5501,7 @@
                              #uuid "e5cc9d31-4feb-3988-8c9a-202440c42a30",
                              :com.boardgamegeek.boardgame/min-players
                              1,
-                             :com.boardgamegeek.boardgame/rating 7.8,
+                             :com.boardgamegeek.boardgame/rating 8.0,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2023,
@@ -6762,7 +6762,7 @@
                              #uuid "860c17e4-5fc1-3054-8cc7-cbffd9c3457f",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 6.2,
+                             :com.boardgamegeek.boardgame/rating 6.1,
                              :name "Poznej vlajky",
                              :com.boardgamegeek.boardgame/categories
                              (list #:com.boardgamegeek.category{:id
@@ -7385,6 +7385,10 @@
                                                                 2040,
                                                                 :name
                                                                 "Hand Management"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                3144,
+                                                                :name
+                                                                "Lane Battler"}
                                    #:com.boardgamegeek.mechanic{:id
                                                                 2041,
                                                                 :name
@@ -9005,9 +9009,17 @@
                                                                 :name
                                                                 "End Game Bonuses"}
                                    #:com.boardgamegeek.mechanic{:id
+                                                                3139,
+                                                                :name
+                                                                "Expiring Actions"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2040,
                                                                 :name
                                                                 "Hand Management"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                3137,
+                                                                :name
+                                                                "Handicaps"}
                                    #:com.boardgamegeek.mechanic{:id
                                                                 2026,
                                                                 :name
@@ -11866,10 +11878,10 @@
                              #uuid "d7e42284-8dbc-392b-baaf-f8545b14ad3a"
                              #uuid "c0d6a7e1-a2dd-3ffc-bac2-abc123f41592"
                              #uuid "ec9a79c1-8253-3d39-9f07-8382ba20e59f"
+                             #uuid "71313fc4-ebb3-34d2-88af-18aa927be782"
                              #uuid "f9647265-16a7-3b8b-9308-31c431b4161c"
                              #uuid "1ee4b023-2d5e-3d20-b7e6-5518636aa56f"
                              #uuid "afde8f77-5843-3220-a160-625c1950acc8"
-                             #uuid "71313fc4-ebb3-34d2-88af-18aa927be782"
                              #uuid "2d2c8a9a-7b7a-3620-b0a0-20ae37bb623d"
                              #uuid "65b397da-a4ad-3880-b821-4f6f9d01cac1"
                              #uuid "4e246238-a085-3796-9723-fada5118f929"
@@ -11913,12 +11925,12 @@
                              #uuid "165261a9-0183-3e53-be82-ccc197c354b8"
                              #uuid "d191a9f8-ef72-334e-b508-69e4d6da454e"
                              #uuid "c273a092-a5a1-3f22-8383-3637506a4b94"
+                             #uuid "860c17e4-5fc1-3054-8cc7-cbffd9c3457f"
                              #uuid "d8a9996a-9dd6-3f02-86c9-f3d3b3fea73a"
                              #uuid "869e59ac-af08-355f-b1e6-6ef561269868"
                              #uuid "d32a635c-ff5d-3c73-a609-d313801541d4"
                              #uuid "55ae5d34-67dd-31a1-97f3-34c8d3726737"
                              #uuid "e57dd1eb-9aab-356d-9d92-55c1704f3f22"
-                             #uuid "860c17e4-5fc1-3054-8cc7-cbffd9c3457f"
                              #uuid "76d0a4d5-6c58-32a4-940f-25915760d406"
                              #uuid "8b053cd5-8172-3fba-9782-060e9b20781e"
                              #uuid "f1a59157-8618-342a-b625-69a3636074c2"
@@ -12038,7 +12050,6 @@
                              #uuid "805bace7-4667-3eb1-b90b-d680cd215d97"
                              #uuid "28bfd12a-29c7-3b1c-b3b9-2e241ba98ee5"
                              #uuid "ec36581d-580f-3030-bdd7-9bf6d6ef5c92"
-                             #uuid "e5cc9d31-4feb-3988-8c9a-202440c42a30"
                              #uuid "79e6c904-6b30-30a8-92ac-f646dbf937aa"
                              #uuid "df5a0e36-0bb0-3167-a8e7-37380063c5bf"
                              #uuid "0528a1b6-794c-36e6-b433-b90c38ff0297"
@@ -12046,6 +12057,7 @@
                              #uuid "ef26bb3d-8f42-3d2a-828e-f5fae7e6ec6a"
                              #uuid "21489cfd-6859-3a26-9603-e63a04e4e720"
                              #uuid "b0b02d32-e7f3-348e-96ca-05a08f334a1c"
+                             #uuid "e5cc9d31-4feb-3988-8c9a-202440c42a30"
                              #uuid "b5506cea-f5ca-30d1-8606-95798babb8fb"
                              #uuid "0071dfa9-ec41-35e2-befc-ecbe183ff272"
                              #uuid "a15b2b97-5bec-3e8c-b15e-9bf80e0ef661"

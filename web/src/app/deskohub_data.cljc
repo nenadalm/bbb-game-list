@@ -6465,7 +6465,7 @@
                              :com.boardgamegeek.boardgame/id "217372",
                              :game/name "The Quest for El Dorado",
                              :com.boardgamegeek.boardgame/thumbnail
-                             "https://cf.geekdo-images.com/b5VyYjNfAxJ4Z-Dx2UWlqg__small/img/TB_X7b0PIfykfnI12rm3bt6rnGY=/fit-in/200x150/filters:strip_icc()/pic7945692.jpg"},
+                             "https://cf.geekdo-images.com/GLXfUI72Qph2136CxWIJww__small/img/VpuiZSI7If-fYSWoaxsL1O_rhnY=/fit-in/200x150/filters:strip_icc()/pic7648372.png"},
                             #uuid "6db1c14d-1110-3bb5-9391-72fab98164d4"
                             {:game/id
                              #uuid "6db1c14d-1110-3bb5-9391-72fab98164d4",

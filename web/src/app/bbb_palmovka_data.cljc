@@ -1663,7 +1663,7 @@
                              #uuid "d533541e-b96f-321a-bd42-08b9ee56f416",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 5.1,
+                             :com.boardgamegeek.boardgame/rating 5.2,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2014,
@@ -7527,7 +7527,11 @@
                                    #:com.boardgamegeek.category{:id
                                                                 1064,
                                                                 :name
-                                                                "Movies / TV / Radio theme"}),
+                                                                "Movies / TV / Radio theme"}
+                                   #:com.boardgamegeek.category{:id
+                                                                1115,
+                                                                :name
+                                                                "Religious"}),
                              :com.boardgamegeek.boardgame/max-play-time
                              20,
                              :com.boardgamegeek.boardgame/max-players
@@ -9994,7 +9998,7 @@
                              #uuid "f71437b5-32e2-305f-8f2b-6f4f6b539eb1",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 6.9,
+                             :com.boardgamegeek.boardgame/rating 7.0,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2875,
@@ -10792,7 +10796,11 @@
                                    #:com.boardgamegeek.mechanic{:id
                                                                 2004,
                                                                 :name
-                                                                "Set Collection"}),
+                                                                "Set Collection"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2009,
+                                                                :name
+                                                                "Trick-taking"}),
                              :name "Rok Pandy",
                              :com.boardgamegeek.boardgame/categories
                              (list #:com.boardgamegeek.category{:id
@@ -11979,7 +11987,7 @@
                              #uuid "9e1a4efa-fad4-375f-8749-c32a13e6adc7",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 7.0,
+                             :com.boardgamegeek.boardgame/rating 6.9,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2026,
@@ -18038,10 +18046,10 @@
                              #uuid "30c12229-f508-341c-9680-149dbdf88523"
                              #uuid "3a47e770-d479-3cdb-aa0d-ca26c7430b90"
                              #uuid "ec9a79c1-8253-3d39-9f07-8382ba20e59f"
-                             #uuid "d533541e-b96f-321a-bd42-08b9ee56f416"
                              #uuid "ef5cc8f5-4a97-3763-8fbf-298df8431abb"
                              #uuid "e851c53f-27b4-34e2-aee1-568ca36fc93c"
                              #uuid "99c1f5d3-b8a0-34f2-a4d1-97bfd885a25d"
+                             #uuid "d533541e-b96f-321a-bd42-08b9ee56f416"
                              #uuid "d1d38421-88de-3dea-a77a-e5995054a551"
                              #uuid "6e6f4eb8-c896-3609-ae50-49ede7fbf6ad"
                              #uuid "a0969dfc-5294-3b41-82bf-220e859197db"
@@ -18199,9 +18207,9 @@
                              #uuid "34a554d0-0c92-34d1-b7e8-78b92ecd459e"
                              #uuid "83ebf243-fee2-38ff-b9d5-81fcd0f60523"
                              #uuid "6060d975-55ab-3687-a5b2-5ff67a9dea5f"
-                             #uuid "f71437b5-32e2-305f-8f2b-6f4f6b539eb1"
                              #uuid "ef7e6cb8-7941-3796-9d46-2196584e78bf"
                              #uuid "c64e760d-cd41-31b1-9626-a196593146fa"
+                             #uuid "9e1a4efa-fad4-375f-8749-c32a13e6adc7"
                              #uuid "715892ae-ae38-312a-a79f-585b4861e968"
                              #uuid "b3ff1def-35b2-3d4f-867d-55f97d8eb799"
                              #uuid "31d52cba-810e-360e-b61f-b1ff618bfbd1"
@@ -18221,10 +18229,10 @@
                              #uuid "d3484476-c0fa-320c-950e-54b1e11f3c25"
                              #uuid "b3a0794c-8e53-3490-adc8-9c993a450d0b"
                              #uuid "81cc0f79-3609-346a-8dde-65ed1c9f3c3a"
+                             #uuid "f71437b5-32e2-305f-8f2b-6f4f6b539eb1"
                              #uuid "b755730e-e213-3b2e-8031-c6800e3e5a06"
                              #uuid "b75229d9-66a3-3ee4-86f4-e1e5f353d9a4"
                              #uuid "99dffa93-d6fc-38fd-bd70-9cd7b38f2301"
-                             #uuid "9e1a4efa-fad4-375f-8749-c32a13e6adc7"
                              #uuid "01f7b705-9b33-3897-969b-343e8a6e682e"
                              #uuid "580a2b07-3cfd-3a4f-8188-9b99253cd3ab"
                              #uuid "993f217f-ae0d-33c1-b31d-a68fe56c11fe"

@@ -447,6 +447,10 @@
                                                                 :name
                                                                 "Open Drafting"}
                                    #:com.boardgamegeek.mechanic{:id
+                                                                2876,
+                                                                :name
+                                                                "Race"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2004,
                                                                 :name
                                                                 "Set Collection"}
@@ -499,16 +503,48 @@
                              #uuid "28e54304-62fc-38c9-9b76-058878323d57",
                              :com.boardgamegeek.boardgame/min-players
                              1,
-                             :com.boardgamegeek.boardgame/rating 6.7,
+                             :com.boardgamegeek.boardgame/rating 7.2,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2023,
                                                                 :name
                                                                 "Cooperative Game"}
                                    #:com.boardgamegeek.mechanic{:id
+                                                                2072,
+                                                                :name
+                                                                "Dice Rolling"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2850,
+                                                                :name
+                                                                "Events"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2885,
+                                                                :name
+                                                                "Finale Ending"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2040,
+                                                                :name
+                                                                "Hand Management"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2836,
+                                                                :name
+                                                                "Lose a Turn"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2078,
+                                                                :name
+                                                                "Point to Point Movement"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2028,
                                                                 :name
                                                                 "Role Playing"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2819,
+                                                                :name
+                                                                "Solo / Solitaire Game"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2853,
+                                                                :name
+                                                                "Stat Check Resolution"}
                                    #:com.boardgamegeek.mechanic{:id
                                                                 2015,
                                                                 :name
@@ -520,6 +556,10 @@
                                                                 :name
                                                                 "Adventure"}
                                    #:com.boardgamegeek.category{:id
+                                                                1046,
+                                                                :name
+                                                                "Fighting"}
+                                   #:com.boardgamegeek.category{:id
                                                                 1024,
                                                                 :name
                                                                 "Horror"}
@@ -528,15 +568,15 @@
                                                                 :name
                                                                 "Novel-based"}),
                              :com.boardgamegeek.boardgame/max-play-time
-                             180,
+                             240,
                              :com.boardgamegeek.boardgame/max-players
                              8,
                              :com.boardgamegeek.boardgame/min-play-time
-                             180,
-                             :com.boardgamegeek.boardgame/id "34",
+                             120,
+                             :com.boardgamegeek.boardgame/id "15987",
                              :game/name "Arkham Horror",
                              :com.boardgamegeek.boardgame/thumbnail
-                             "https://cf.geekdo-images.com/ptf7zHFv4Q6W2-DCUIeEuQ__small/img/0u0I5GU299aP1isYPSgUFCv5bMs=/fit-in/200x150/filters:strip_icc()/pic309648.jpg"},
+                             "https://cf.geekdo-images.com/9cJf4kd_HZQo6NunfJlo9w__small/img/6VzhMMmGOxNTCHQ-8iFdn5vINis=/fit-in/200x150/filters:strip_icc()/pic175966.jpg"},
                             #uuid "667e0ced-a3ec-32f8-946a-b20c0f4325bf"
                             {:name "Atraxa, Grand Unifier",
                              :game/id
@@ -2954,7 +2994,7 @@
                              :com.boardgamegeek.boardgame/id "129622",
                              :game/name "Love Letter",
                              :com.boardgamegeek.boardgame/thumbnail
-                             "https://cf.geekdo-images.com/JT_06u5Eung6jueDM3kvpA__small/img/VUGQpV9kneYLvkYYk24dxWWxtjI=/fit-in/200x150/filters:strip_icc()/pic9868049.jpg"},
+                             "https://cf.geekdo-images.com/T1ltXwapFUtghS9A7_tf4g__small/img/GtNX7gCmGpw39Tr6JApWC3Aga5U=/fit-in/200x150/filters:strip_icc()/pic1401448.jpg"},
                             #uuid "5f070415-876d-33b7-83e4-205db0a9cf82"
                             {:name "Lušťovky: expert",
                              :game/id
@@ -3397,51 +3437,15 @@
                                                                 :name
                                                                 "Dice Rolling"}
                                    #:com.boardgamegeek.mechanic{:id
-                                                                2676,
-                                                                :name
-                                                                "Grid Movement"}
-                                   #:com.boardgamegeek.mechanic{:id
-                                                                2026,
-                                                                :name
-                                                                "Hexagon Grid"}
-                                   #:com.boardgamegeek.mechanic{:id
                                                                 2011,
                                                                 :name
-                                                                "Modular Board"}
-                                   #:com.boardgamegeek.mechanic{:id
-                                                                2661,
-                                                                :name
-                                                                "Push Your Luck"}
-                                   #:com.boardgamegeek.mechanic{:id
-                                                                2035,
-                                                                :name
-                                                                "Roll / Spin and Move"}
-                                   #:com.boardgamegeek.mechanic{:id
-                                                                2004,
-                                                                :name
-                                                                "Set Collection"}
-                                   #:com.boardgamegeek.mechanic{:id
-                                                                2020,
-                                                                :name
-                                                                "Simultaneous Action Selection"}
-                                   #:com.boardgamegeek.mechanic{:id
-                                                                2015,
-                                                                :name
-                                                                "Variable Player Powers"}),
+                                                                "Modular Board"}),
                              :name "Mágové z Hexanu",
                              :com.boardgamegeek.boardgame/categories
                              (list #:com.boardgamegeek.category{:id
                                                                 1002,
                                                                 :name
                                                                 "Card Game"}
-                                   #:com.boardgamegeek.category{:id
-                                                                1044,
-                                                                :name
-                                                                "Collectible Components"}
-                                   #:com.boardgamegeek.category{:id
-                                                                1017,
-                                                                :name
-                                                                "Dice"}
                                    #:com.boardgamegeek.category{:id
                                                                 1010,
                                                                 :name
@@ -3451,24 +3455,34 @@
                                                                 :name
                                                                 "Fighting"}),
                              :com.boardgamegeek.boardgame/max-play-time
-                             45,
+                             60,
                              :com.boardgamegeek.boardgame/max-players
                              6,
                              :com.boardgamegeek.boardgame/min-play-time
-                             45,
-                             :com.boardgamegeek.boardgame/id "135484",
-                             :game/name "Mágové z Hexanu"},
+                             60,
+                             :com.boardgamegeek.boardgame/id "136375",
+                             :game/name "Mágové z Hexanu",
+                             :com.boardgamegeek.boardgame/thumbnail
+                             "https://cf.geekdo-images.com/oPAgB030tDgH54TEa5q9BA__small/img/QDws7w3D6UqTDzGTzKVa35onPjE=/fit-in/200x150/filters:strip_icc()/pic4024794.jpg"},
                             #uuid "456d479c-8791-3533-bc06-24219803ec40"
                             {:game/id
                              #uuid "456d479c-8791-3533-bc06-24219803ec40",
                              :com.boardgamegeek.boardgame/min-players
-                             2,
-                             :com.boardgamegeek.boardgame/rating 6.4,
+                             1,
+                             :com.boardgamegeek.boardgame/rating 8.2,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
-                                                                2057,
+                                                                2001,
                                                                 :name
-                                                                "Chit-Pull System"}
+                                                                "Action Points"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2018,
+                                                                :name
+                                                                "Campaign / Battle Card Driven"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2023,
+                                                                :name
+                                                                "Cooperative Game"}
                                    #:com.boardgamegeek.mechanic{:id
                                                                 2072,
                                                                 :name
@@ -3478,9 +3492,41 @@
                                                                 :name
                                                                 "Hand Management"}
                                    #:com.boardgamegeek.mechanic{:id
-                                                                2079,
+                                                                2891,
                                                                 :name
-                                                                "Variable Phase Order"}
+                                                                "Hidden Roles"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2837,
+                                                                :name
+                                                                "Interrupts"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2011,
+                                                                :name
+                                                                "Modular Board"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2685,
+                                                                :name
+                                                                "Player Elimination"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2822,
+                                                                :name
+                                                                "Scenario / Mission / Campaign Game"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2820,
+                                                                :name
+                                                                "Semi-Cooperative Game"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2819,
+                                                                :name
+                                                                "Solo / Solitaire Game"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2019,
+                                                                :name
+                                                                "Team-Based Game"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2814,
+                                                                :name
+                                                                "Traitor Game"}
                                    #:com.boardgamegeek.mechanic{:id
                                                                 2015,
                                                                 :name
@@ -3488,13 +3534,13 @@
                              :name "Nemesis",
                              :com.boardgamegeek.boardgame/categories
                              (list #:com.boardgamegeek.category{:id
-                                                                1117,
+                                                                1022,
                                                                 :name
-                                                                "Book"}
+                                                                "Adventure"}
                                    #:com.boardgamegeek.category{:id
-                                                                1046,
+                                                                1024,
                                                                 :name
-                                                                "Fighting"}
+                                                                "Horror"}
                                    #:com.boardgamegeek.category{:id
                                                                 1047,
                                                                 :name
@@ -3502,21 +3548,17 @@
                                    #:com.boardgamegeek.category{:id
                                                                 1016,
                                                                 :name
-                                                                "Science Fiction"}
-                                   #:com.boardgamegeek.category{:id
-                                                                1019,
-                                                                :name
-                                                                "Wargame"}),
+                                                                "Science Fiction"}),
                              :com.boardgamegeek.boardgame/max-play-time
-                             30,
+                             180,
                              :com.boardgamegeek.boardgame/max-players
-                             2,
+                             5,
                              :com.boardgamegeek.boardgame/min-play-time
-                             30,
-                             :com.boardgamegeek.boardgame/id "3481",
+                             90,
+                             :com.boardgamegeek.boardgame/id "167355",
                              :game/name "Nemesis",
                              :com.boardgamegeek.boardgame/thumbnail
-                             "https://cf.geekdo-images.com/ZyxM1j4npszc_zjsADGNaQ__small/img/DPFnHFKoPL7Z-APegMgRN5dmIEY=/fit-in/200x150/filters:strip_icc()/pic30998.jpg"},
+                             "https://cf.geekdo-images.com/4KSmlm59w0GwLIlgDnJDAQ__small/img/P20AxSqNHOEM5qT_doqeeE7JAHQ=/fit-in/200x150/filters:strip_icc()/pic8211747.png"},
                             #uuid "ce164ec5-d7aa-3247-b9f2-cfb37eb595eb"
                             {:game/id
                              #uuid "ce164ec5-d7aa-3247-b9f2-cfb37eb595eb",
@@ -3808,29 +3850,77 @@
                             {:game/id
                              #uuid "db6d2f3a-d731-3ddd-9e97-4b857d9ac065",
                              :com.boardgamegeek.boardgame/min-players
-                             3,
-                             :com.boardgamegeek.boardgame/rating 6.3,
+                             2,
+                             :com.boardgamegeek.boardgame/rating 7.1,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
-                                                                2009,
+                                                                2912,
                                                                 :name
-                                                                "Trick-taking"}),
+                                                                "Contracts"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2850,
+                                                                :name
+                                                                "Events"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2902,
+                                                                :name
+                                                                "Income"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2962,
+                                                                :name
+                                                                "Move Through Deck"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2041,
+                                                                :name
+                                                                "Open Drafting"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2911,
+                                                                :name
+                                                                "Ownership"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2661,
+                                                                :name
+                                                                "Push Your Luck"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2876,
+                                                                :name
+                                                                "Race"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2004,
+                                                                :name
+                                                                "Set Collection"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                3100,
+                                                                :name
+                                                                "Tags"}),
                              :name "Port Royal",
                              :com.boardgamegeek.boardgame/categories
                              (list #:com.boardgamegeek.category{:id
                                                                 1002,
                                                                 :name
-                                                                "Card Game"}),
+                                                                "Card Game"}
+                                   #:com.boardgamegeek.category{:id
+                                                                1021,
+                                                                :name
+                                                                "Economic"}
+                                   #:com.boardgamegeek.category{:id
+                                                                1008,
+                                                                :name
+                                                                "Nautical"}
+                                   #:com.boardgamegeek.category{:id
+                                                                1090,
+                                                                :name
+                                                                "Pirates"}),
                              :com.boardgamegeek.boardgame/max-play-time
-                             60,
+                             50,
                              :com.boardgamegeek.boardgame/max-players
-                             4,
+                             5,
                              :com.boardgamegeek.boardgame/min-play-time
-                             60,
-                             :com.boardgamegeek.boardgame/id "565",
+                             20,
+                             :com.boardgamegeek.boardgame/id "156009",
                              :game/name "Port Royal",
                              :com.boardgamegeek.boardgame/thumbnail
-                             "https://cf.geekdo-images.com/YieNLWVLKMERmrEosQsKOA__small/img/Vd8kb9AT204KNdE5GXBBK7JQL7g=/fit-in/200x150/filters:strip_icc()/pic248213.jpg"},
+                             "https://cf.geekdo-images.com/9lQIIxg_l6G-ZWmTqEHlOA__small/img/uiCYTRqVF3TMqfpFGM-O0az_Q4A=/fit-in/200x150/filters:strip_icc()/pic1949286.jpg"},
                             #uuid "f7625727-1129-3703-96c0-442c8ac00dae"
                             {:game/id
                              #uuid "f7625727-1129-3703-96c0-442c8ac00dae",
@@ -4097,6 +4187,10 @@
                              :com.boardgamegeek.boardgame/rating 8.1,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
+                                                                2840,
+                                                                :name
+                                                                "Action / Event"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2001,
                                                                 :name
                                                                 "Action Points"}
@@ -5220,9 +5314,17 @@
                                                                 :name
                                                                 "End Game Bonuses"}
                                    #:com.boardgamegeek.mechanic{:id
+                                                                3139,
+                                                                :name
+                                                                "Expiring Actions"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2040,
                                                                 :name
                                                                 "Hand Management"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                3137,
+                                                                :name
+                                                                "Handicaps"}
                                    #:com.boardgamegeek.mechanic{:id
                                                                 2026,
                                                                 :name
@@ -5584,10 +5686,6 @@
                              :name "Městečka na dlani",
                              :com.boardgamegeek.boardgame/categories
                              (list #:com.boardgamegeek.category{:id
-                                                                1009,
-                                                                :name
-                                                                "Abstract Strategy"}
-                                   #:com.boardgamegeek.category{:id
                                                                 1089,
                                                                 :name
                                                                 "Animals"}
@@ -6284,11 +6382,9 @@
                              #uuid "41294cb9-5182-3d94-9146-761b3c5c0a98"
                              #uuid "9174edea-2d8c-30ee-a424-4c2c72371e18"
                              #uuid "7d486371-bb65-3063-b535-ceba4189d8ed"
-                             #uuid "db6d2f3a-d731-3ddd-9e97-4b857d9ac065"
                              #uuid "8af65315-b94d-3484-be10-eaf75cc6d55a"
                              #uuid "bb8434ca-528e-3b5f-bfc5-5eebbe2c00a0"
                              #uuid "104f4887-a6bd-328c-bbca-6b51911b4a05"
-                             #uuid "456d479c-8791-3533-bc06-24219803ec40"
                              #uuid "7369ff3a-fe64-30e3-8363-9067a97ac8b4"
                              #uuid "a528cdc2-c5e5-3afb-8043-1cfa5cde859a"
                              #uuid "c8f93560-ab90-3e08-af95-140ebb860697"
@@ -6296,7 +6392,6 @@
                              #uuid "6bdd63a2-940d-3e46-a254-30ccff2b0d49"
                              #uuid "05b86bc1-8bf9-368f-a8af-9003ac8e3733"
                              #uuid "24e29fc0-4246-32b5-8d1a-158e40691c8b"
-                             #uuid "28e54304-62fc-38c9-9b76-058878323d57"
                              #uuid "d99a604c-79ce-3c2e-b6a2-f43488d5d4c3"
                              #uuid "ae0615cd-5ce7-35f2-853a-1aae65d8eaaa"
                              #uuid "63e5002f-f8a6-36bd-81b5-2f817477eecf"
@@ -6316,6 +6411,8 @@
                              #uuid "5b349ead-c3fb-374b-bb6c-47fcc3843355"
                              #uuid "1add2eb4-1fca-39b2-a15b-4a7d68571409"
                              #uuid "e1d04b1f-1d94-3006-958a-ee81242dab6d"
+                             #uuid "db6d2f3a-d731-3ddd-9e97-4b857d9ac065"
+                             #uuid "28e54304-62fc-38c9-9b76-058878323d57"
                              #uuid "69895ff2-b990-3611-827e-f4f7fd32eb8a"
                              #uuid "0b5d8490-cda6-3f85-ac58-70ed3aefe115"
                              #uuid "2ca189f5-8500-3bf3-99b6-ec3203b0c227"
@@ -6352,6 +6449,7 @@
                              #uuid "ba290158-1610-3e16-94fa-7dedd0ef5e08"
                              #uuid "ee1eea0e-7583-3d7b-aff5-526c4139d995"
                              #uuid "eacd7b54-1c2a-34c6-96a1-f4fa627dddb4"
+                             #uuid "456d479c-8791-3533-bc06-24219803ec40"
                              #uuid "06f44a02-a372-340e-96f1-70be40f68cdd"
                              #uuid "f944b1ee-72e5-3ea8-832f-4eaf0dde6f09"
                              #uuid "0e13524e-0d23-310c-a97e-3ef1583014b4"
@@ -6432,6 +6530,7 @@
                              #uuid "06f44a02-a372-340e-96f1-70be40f68cdd"
                              #uuid "cdb9785e-e723-341e-933e-9853dce18179"
                              #uuid "088f7a46-b531-3b14-ae5b-dcbb5fc02670"
+                             #uuid "456d479c-8791-3533-bc06-24219803ec40"
                              #uuid "ba290158-1610-3e16-94fa-7dedd0ef5e08"
                              #uuid "a7d936b6-1b82-3474-9935-ae596b33f366"
                              #uuid "f944b1ee-72e5-3ea8-832f-4eaf0dde6f09"
@@ -6470,9 +6569,9 @@
                              #uuid "9b35ef05-2feb-3e25-b2ef-379d47111a53"
                              #uuid "2ca189f5-8500-3bf3-99b6-ec3203b0c227"
                              #uuid "2a88531b-d1d3-36e6-9b93-2266c3809d76"
-                             #uuid "456d479c-8791-3533-bc06-24219803ec40"
                              #uuid "ce164ec5-d7aa-3247-b9f2-cfb37eb595eb"
                              #uuid "d5380d3b-56d5-3783-a863-1af12c39f5c7"
+                             #uuid "db6d2f3a-d731-3ddd-9e97-4b857d9ac065"
                              #uuid "5e611ca2-e99d-358f-adc6-f3f7bcfb3ad5"
                              #uuid "3da3ce69-4e95-3c15-beec-5d9ec2078260"
                              #uuid "fa03eb68-8ad8-3a1d-b593-d33dabd89bad"
@@ -6501,7 +6600,6 @@
                              #uuid "7d486371-bb65-3063-b535-ceba4189d8ed"
                              #uuid "6e8ce4f2-3cc4-37b8-9002-721e44843aaf"
                              #uuid "0170d252-3262-32c6-a950-02dfa5ae3fa8"
-                             #uuid "db6d2f3a-d731-3ddd-9e97-4b857d9ac065"
                              #uuid "f7625727-1129-3703-96c0-442c8ac00dae"
                              #uuid "148309a1-2159-3de0-816b-266f7301dd3d"
                              #uuid "039128b4-9d27-3393-9744-2cc0a740cd09"
@@ -6567,7 +6665,6 @@
                              #uuid "aa2a14f6-6296-368a-8fab-970e48ba9430"
                              #uuid "f159751b-d636-327e-aedf-917fbfaf7655"
                              #uuid "9b35ef05-2feb-3e25-b2ef-379d47111a53"
-                             #uuid "456d479c-8791-3533-bc06-24219803ec40"
                              #uuid "ee1eea0e-7583-3d7b-aff5-526c4139d995"
                              #uuid "7bae0b38-0a96-3ecc-b46e-2fb84ebd8dd8"
                              #uuid "1f6abbcc-6aa7-3fbf-8c11-f5ea47b5cb4d"
@@ -6594,7 +6691,6 @@
                              #uuid "0ac49038-fe25-3aa3-b33b-ce180b8b84ed"
                              #uuid "088f7a46-b531-3b14-ae5b-dcbb5fc02670"
                              #uuid "d5380d3b-56d5-3783-a863-1af12c39f5c7"
-                             #uuid "db6d2f3a-d731-3ddd-9e97-4b857d9ac065"
                              #uuid "3da3ce69-4e95-3c15-beec-5d9ec2078260"
                              #uuid "fa03eb68-8ad8-3a1d-b593-d33dabd89bad"
                              #uuid "7c3801ac-e417-346c-a923-a047750758ea"
@@ -6606,7 +6702,9 @@
                              #uuid "55ae5d34-67dd-31a1-97f3-34c8d3726737"
                              #uuid "7d486371-bb65-3063-b535-ceba4189d8ed"
                              #uuid "abc5edec-2835-3550-b622-c491cdafdb5e"
+                             #uuid "456d479c-8791-3533-bc06-24219803ec40"
                              #uuid "ce164ec5-d7aa-3247-b9f2-cfb37eb595eb"
+                             #uuid "db6d2f3a-d731-3ddd-9e97-4b857d9ac065"
                              #uuid "f7625727-1129-3703-96c0-442c8ac00dae"
                              #uuid "148309a1-2159-3de0-816b-266f7301dd3d"
                              #uuid "ba290158-1610-3e16-94fa-7dedd0ef5e08"
@@ -6735,6 +6833,7 @@
                              #uuid "ae0615cd-5ce7-35f2-853a-1aae65d8eaaa"
                              #uuid "7d486371-bb65-3063-b535-ceba4189d8ed"
                              #uuid "0b5d8490-cda6-3f85-ac58-70ed3aefe115"
+                             #uuid "db6d2f3a-d731-3ddd-9e97-4b857d9ac065"
                              #uuid "5e611ca2-e99d-358f-adc6-f3f7bcfb3ad5"
                              #uuid "6e6f4eb8-c896-3609-ae50-49ede7fbf6ad"
                              #uuid "ee1eea0e-7583-3d7b-aff5-526c4139d995"
@@ -6754,7 +6853,6 @@
                              #uuid "34a554d0-0c92-34d1-b7e8-78b92ecd459e"
                              #uuid "1add2eb4-1fca-39b2-a15b-4a7d68571409"
                              #uuid "e1d04b1f-1d94-3006-958a-ee81242dab6d"
-                             #uuid "456d479c-8791-3533-bc06-24219803ec40"
                              #uuid "44de8c27-9942-39ca-997c-57ff932fc882"
                              #uuid "039128b4-9d27-3393-9744-2cc0a740cd09"
                              #uuid "1f6abbcc-6aa7-3fbf-8c11-f5ea47b5cb4d"
@@ -6768,7 +6866,6 @@
                              #uuid "ecfc2dff-e568-310a-a7db-c6d3724cfde2"
                              #uuid "77b28b72-1d4f-30b5-aafa-0bfa9d934cb7"
                              #uuid "85574f84-6988-3f70-bc40-ac7e3a7a33d1"
-                             #uuid "2a88531b-d1d3-36e6-9b93-2266c3809d76"
                              #uuid "ce164ec5-d7aa-3247-b9f2-cfb37eb595eb"
                              #uuid "d5380d3b-56d5-3783-a863-1af12c39f5c7"
                              #uuid "2c43dc7f-08f4-3ad6-a185-fcd54997b760"
@@ -6786,8 +6883,8 @@
                              #uuid "0ac49038-fe25-3aa3-b33b-ce180b8b84ed"
                              #uuid "088f7a46-b531-3b14-ae5b-dcbb5fc02670"
                              #uuid "6e8ce4f2-3cc4-37b8-9002-721e44843aaf"
+                             #uuid "2a88531b-d1d3-36e6-9b93-2266c3809d76"
                              #uuid "0170d252-3262-32c6-a950-02dfa5ae3fa8"
-                             #uuid "db6d2f3a-d731-3ddd-9e97-4b857d9ac065"
                              #uuid "fa03eb68-8ad8-3a1d-b593-d33dabd89bad"
                              #uuid "7c3801ac-e417-346c-a923-a047750758ea"
                              #uuid "a7d936b6-1b82-3474-9935-ae596b33f366"
@@ -6798,13 +6895,14 @@
                              #uuid "7d309184-ca47-30a1-8ead-7135f26f59fd"
                              #uuid "0ec4024f-0e85-3ed0-aa2e-5260f718232c"
                              #uuid "abc5edec-2835-3550-b622-c491cdafdb5e"
+                             #uuid "456d479c-8791-3533-bc06-24219803ec40"
                              #uuid "f7625727-1129-3703-96c0-442c8ac00dae"
                              #uuid "148309a1-2159-3de0-816b-266f7301dd3d"
                              #uuid "ba290158-1610-3e16-94fa-7dedd0ef5e08"
+                             #uuid "28e54304-62fc-38c9-9b76-058878323d57"
                              #uuid "bf8d01be-0dae-35e4-a457-a3f4049c8606"
                              #uuid "f944b1ee-72e5-3ea8-832f-4eaf0dde6f09"
                              #uuid "54c50c24-6cf7-35b1-9966-0eddfdef2895"
-                             #uuid "28e54304-62fc-38c9-9b76-058878323d57"
                              #uuid "24e29fc0-4246-32b5-8d1a-158e40691c8b"],
                             :com.boardgamegeek.boardgame/max-play-time
                             [#uuid "667e0ced-a3ec-32f8-946a-b20c0f4325bf"
@@ -6893,7 +6991,6 @@
                              #uuid "c8f93560-ab90-3e08-af95-140ebb860697"
                              #uuid "7d486371-bb65-3063-b535-ceba4189d8ed"
                              #uuid "e1d04b1f-1d94-3006-958a-ee81242dab6d"
-                             #uuid "456d479c-8791-3533-bc06-24219803ec40"
                              #uuid "44de8c27-9942-39ca-997c-57ff932fc882"
                              #uuid "8af65315-b94d-3484-be10-eaf75cc6d55a"
                              #uuid "1f6abbcc-6aa7-3fbf-8c11-f5ea47b5cb4d"
@@ -6903,20 +7000,20 @@
                              #uuid "ecfc2dff-e568-310a-a7db-c6d3724cfde2"
                              #uuid "582d2648-b634-3370-a31e-bef979dab3f3"
                              #uuid "85574f84-6988-3f70-bc40-ac7e3a7a33d1"
-                             #uuid "2a88531b-d1d3-36e6-9b93-2266c3809d76"
                              #uuid "ce164ec5-d7aa-3247-b9f2-cfb37eb595eb"
                              #uuid "d5380d3b-56d5-3783-a863-1af12c39f5c7"
                              #uuid "5e611ca2-e99d-358f-adc6-f3f7bcfb3ad5"
                              #uuid "2c43dc7f-08f4-3ad6-a185-fcd54997b760"
                              #uuid "018b1acc-9502-34ad-8479-cb3758bba5b5"
                              #uuid "6d08650d-46f6-38b6-ad1c-5910684afba1"
+                             #uuid "db6d2f3a-d731-3ddd-9e97-4b857d9ac065"
                              #uuid "77b28b72-1d4f-30b5-aafa-0bfa9d934cb7"
                              #uuid "5b349ead-c3fb-374b-bb6c-47fcc3843355"
                              #uuid "104f4887-a6bd-328c-bbca-6b51911b4a05"
                              #uuid "c0755e4b-2acc-34dc-8e23-68825e95b8dc"
                              #uuid "34a554d0-0c92-34d1-b7e8-78b92ecd459e"
                              #uuid "1add2eb4-1fca-39b2-a15b-4a7d68571409"
-                             #uuid "db6d2f3a-d731-3ddd-9e97-4b857d9ac065"
+                             #uuid "2a88531b-d1d3-36e6-9b93-2266c3809d76"
                              #uuid "6e6f4eb8-c896-3609-ae50-49ede7fbf6ad"
                              #uuid "f4fc95a6-49c7-35b0-a88e-e67baaf858a2"
                              #uuid "38af37ce-841a-38a4-a7e4-c543267b49f1"
@@ -6949,9 +7046,10 @@
                              #uuid "0ec4024f-0e85-3ed0-aa2e-5260f718232c"
                              #uuid "f7625727-1129-3703-96c0-442c8ac00dae"
                              #uuid "0071dfa9-ec41-35e2-befc-ecbe183ff272"
-                             #uuid "28e54304-62fc-38c9-9b76-058878323d57"
                              #uuid "bf8d01be-0dae-35e4-a457-a3f4049c8606"
+                             #uuid "456d479c-8791-3533-bc06-24219803ec40"
                              #uuid "54c50c24-6cf7-35b1-9966-0eddfdef2895"
                              #uuid "0b0ba83c-ba8f-3c56-8b3e-a2fc3bc7f5a4"
+                             #uuid "28e54304-62fc-38c9-9b76-058878323d57"
                              #uuid "24e29fc0-4246-32b5-8d1a-158e40691c8b"
                              #uuid "e4aa4bf2-7c2c-3f92-9ea4-b86a7a51095c"]}})

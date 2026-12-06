@@ -406,7 +406,7 @@
                              :languages ["en"],
                              :game/name "Arcs",
                              :com.boardgamegeek.boardgame/thumbnail
-                             nil},
+                             "https://cf.geekdo-images.com/g9TlY_e-lRG2HsXOsBMG4w__small/img/0oOas7_3si5VYdxPvn5dGhkWE08=/fit-in/200x150/filters:strip_icc()/pic9944474.png"},
                             #uuid "b4f41567-772b-3138-88ba-70d5964ad01b"
                             {:game/id
                              #uuid "b4f41567-772b-3138-88ba-70d5964ad01b",
@@ -1991,6 +1991,10 @@
                                                                 :name
                                                                 "Push Your Luck"}
                                    #:com.boardgamegeek.mechanic{:id
+                                                                3141,
+                                                                :name
+                                                                "Retirement"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2035,
                                                                 :name
                                                                 "Roll / Spin and Move"}
@@ -3352,7 +3356,7 @@
                              :languages ["cs"],
                              :game/name "Love Letter",
                              :com.boardgamegeek.boardgame/thumbnail
-                             "https://cf.geekdo-images.com/JT_06u5Eung6jueDM3kvpA__small/img/VUGQpV9kneYLvkYYk24dxWWxtjI=/fit-in/200x150/filters:strip_icc()/pic9868049.jpg"},
+                             "https://cf.geekdo-images.com/T1ltXwapFUtghS9A7_tf4g__small/img/GtNX7gCmGpw39Tr6JApWC3Aga5U=/fit-in/200x150/filters:strip_icc()/pic1401448.jpg"},
                             #uuid "d8ac8dc4-6760-3f12-96c2-e3420b291781"
                             {:game/id
                              #uuid "d8ac8dc4-6760-3f12-96c2-e3420b291781",
@@ -4329,6 +4333,10 @@
                              :com.boardgamegeek.boardgame/rating 8.1,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
+                                                                2840,
+                                                                :name
+                                                                "Action / Event"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2001,
                                                                 :name
                                                                 "Action Points"}
@@ -4732,7 +4740,7 @@
                              #uuid "50fc1352-f62f-3b32-851f-4bdec9eda627",
                              :com.boardgamegeek.boardgame/min-players
                              1,
-                             :com.boardgamegeek.boardgame/rating 7.6,
+                             :com.boardgamegeek.boardgame/rating 7.5,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2689,
@@ -5209,7 +5217,7 @@
                              #uuid "249d39f7-a5f3-3211-872d-b2ef71a7b196",
                              :com.boardgamegeek.boardgame/min-players
                              1,
-                             :com.boardgamegeek.boardgame/rating 7.7,
+                             :com.boardgamegeek.boardgame/rating 7.8,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2072,
@@ -5630,9 +5638,17 @@
                                                                 :name
                                                                 "End Game Bonuses"}
                                    #:com.boardgamegeek.mechanic{:id
+                                                                3139,
+                                                                :name
+                                                                "Expiring Actions"}
+                                   #:com.boardgamegeek.mechanic{:id
                                                                 2040,
                                                                 :name
                                                                 "Hand Management"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                3137,
+                                                                :name
+                                                                "Handicaps"}
                                    #:com.boardgamegeek.mechanic{:id
                                                                 2026,
                                                                 :name
@@ -7182,6 +7198,7 @@
                              #uuid "53a695cf-9848-3886-83f2-221b8e81c67a"
                              #uuid "719e0e67-ef80-3db4-85ca-f060202a40d2"
                              #uuid "5b444b22-2047-3124-af08-48687f72a6b5"
+                             #uuid "50fc1352-f62f-3b32-851f-4bdec9eda627"
                              #uuid "7ce4acbd-f5ed-3800-9116-83ec4caff1ea"
                              #uuid "7c3801ac-e417-346c-a923-a047750758ea"
                              #uuid "ee251f41-b54c-3c3d-ad55-d9a6adef30ea"
@@ -7189,16 +7206,15 @@
                              #uuid "cf1e8f0b-c580-3564-8e6e-e3cc8df2c060"
                              #uuid "d8f6900d-5012-3d09-8a9e-d26613e7690f"
                              #uuid "e9e59065-5acd-3d1d-876b-8cb866541534"
-                             #uuid "50fc1352-f62f-3b32-851f-4bdec9eda627"
                              #uuid "85e81f28-537a-3748-822c-daaecca3b612"
                              #uuid "54b7d1a4-f4c9-3dfb-a3cf-e94ce0c9d660"
                              #uuid "449377c8-c54e-333f-a0a5-8ff81f882894"
                              #uuid "43771435-28f6-3221-b49b-19e26d73c06f"
                              #uuid "0c3a8fae-f097-3fe9-aa64-571168a583e4"
                              #uuid "f34c07d8-a2a8-3a10-8e63-5059a3e9e35c"
-                             #uuid "249d39f7-a5f3-3211-872d-b2ef71a7b196"
                              #uuid "99060139-4d5e-36c5-9110-0c35b80fc62b"
                              #uuid "b4f41567-772b-3138-88ba-70d5964ad01b"
+                             #uuid "249d39f7-a5f3-3211-872d-b2ef71a7b196"
                              #uuid "54c50c24-6cf7-35b1-9966-0eddfdef2895"
                              #uuid "c180dcbb-f5dd-3cdf-acb3-dfe83bc594ec"
                              #uuid "e9d7e4f3-6f6a-3f9d-9321-3e41aeda168a"

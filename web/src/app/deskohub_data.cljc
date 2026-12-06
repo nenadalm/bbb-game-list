@@ -553,7 +553,7 @@
                              :com.boardgamegeek.boardgame/id "359871",
                              :game/name "Arcs",
                              :com.boardgamegeek.boardgame/thumbnail
-                             nil},
+                             "https://cf.geekdo-images.com/g9TlY_e-lRG2HsXOsBMG4w__small/img/0oOas7_3si5VYdxPvn5dGhkWE08=/fit-in/200x150/filters:strip_icc()/pic9944474.png"},
                             #uuid "0ec4024f-0e85-3ed0-aa2e-5260f718232c"
                             {:game/id
                              #uuid "0ec4024f-0e85-3ed0-aa2e-5260f718232c",
@@ -605,6 +605,10 @@
                                                                 2041,
                                                                 :name
                                                                 "Open Drafting"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2876,
+                                                                :name
+                                                                "Race"}
                                    #:com.boardgamegeek.mechanic{:id
                                                                 2004,
                                                                 :name
@@ -658,7 +662,7 @@
                              #uuid "65e03e67-6dd2-37c2-bcc6-5fc01b8f4620",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 7.4,
+                             :com.boardgamegeek.boardgame/rating 7.5,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 3002,
@@ -1576,6 +1580,10 @@
                                                                 2661,
                                                                 :name
                                                                 "Push Your Luck"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                3141,
+                                                                :name
+                                                                "Retirement"}
                                    #:com.boardgamegeek.mechanic{:id
                                                                 2002,
                                                                 :name
@@ -3313,7 +3321,7 @@
                              #uuid "457af9d0-dff8-3daa-90d9-02dfbef1736f",
                              :com.boardgamegeek.boardgame/min-players
                              2,
-                             :com.boardgamegeek.boardgame/rating 7.3,
+                             :com.boardgamegeek.boardgame/rating 7.4,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2012,
@@ -4415,7 +4423,7 @@
                              #uuid "990158d0-56bc-3e85-be21-a454bd738471",
                              :com.boardgamegeek.boardgame/min-players
                              1,
-                             :com.boardgamegeek.boardgame/rating 7.8,
+                             :com.boardgamegeek.boardgame/rating 7.7,
                              :com.boardgamegeek.boardgame/mechanics
                              (list #:com.boardgamegeek.mechanic{:id
                                                                 2883,
@@ -6457,7 +6465,7 @@
                              :com.boardgamegeek.boardgame/id "217372",
                              :game/name "The Quest for El Dorado",
                              :com.boardgamegeek.boardgame/thumbnail
-                             "https://cf.geekdo-images.com/b5VyYjNfAxJ4Z-Dx2UWlqg__small/img/TB_X7b0PIfykfnI12rm3bt6rnGY=/fit-in/200x150/filters:strip_icc()/pic7945692.jpg"},
+                             "https://cf.geekdo-images.com/jMTRWdgrJoIjCmoUrDwQqA__small/img/3KpbgAKXP8GTHI4khEvIxibdWFw=/fit-in/200x150/filters:strip_icc()/pic9961784.png"},
                             #uuid "6db1c14d-1110-3bb5-9391-72fab98164d4"
                             {:game/id
                              #uuid "6db1c14d-1110-3bb5-9391-72fab98164d4",
@@ -7525,16 +7533,15 @@
                              #uuid "9cfc6178-7bb7-3670-9d1d-e74412bd0a23"
                              #uuid "6cb576ec-1372-3583-bab7-df279410f9b2"
                              #uuid "2dc322b0-ef94-3b68-ad5e-19c30b35d348"
-                             #uuid "457af9d0-dff8-3daa-90d9-02dfbef1736f"
                              #uuid "6a4265e9-fdb5-361d-8d97-2ce82c8cb801"
                              #uuid "ab2c0722-a352-35b9-97a6-fdb65bfbcd43"
-                             #uuid "65e03e67-6dd2-37c2-bcc6-5fc01b8f4620"
                              #uuid "f6358c6d-587f-3ca9-8501-68859005fb86"
                              #uuid "f49fab51-1d4d-3849-b943-6d18e3b10a71"
                              #uuid "6ec0b4db-6cca-3c7b-b983-5833527283fd"
                              #uuid "a5fc263e-513f-3a6e-a196-9f328b3892c1"
                              #uuid "e8d2a59c-f315-3860-9608-b04f893cbc93"
                              #uuid "548d40ad-9562-3712-a0a0-f072f66b395c"
+                             #uuid "457af9d0-dff8-3daa-90d9-02dfbef1736f"
                              #uuid "088f7a46-b531-3b14-ae5b-dcbb5fc02670"
                              #uuid "26121102-4728-3717-97a8-640bdedbea8d"
                              #uuid "91cb3cb8-649c-39ef-8155-15494d1b454e"
@@ -7542,6 +7549,7 @@
                              #uuid "568da493-2833-3009-ad26-7108e0683081"
                              #uuid "a346b0d6-8cee-35c0-b19d-9cca4d686b76"
                              #uuid "d2c146ec-def1-3163-b6b5-0f4671dce127"
+                             #uuid "65e03e67-6dd2-37c2-bcc6-5fc01b8f4620"
                              #uuid "24a04d97-a632-349a-b9b1-bb49af1a096a"
                              #uuid "bd1d87d3-0c87-35ce-be59-63074aafb4c9"
                              #uuid "4fdbc5f5-0551-347b-aac9-d8f2859b4a68"
@@ -7562,10 +7570,10 @@
                              #uuid "28bfd12a-29c7-3b1c-b3b9-2e241ba98ee5"
                              #uuid "63c5172c-2cbb-310a-aca4-662b40eb7a62"
                              #uuid "da5e5627-3890-3c39-be80-e5d5743f1e06"
+                             #uuid "990158d0-56bc-3e85-be21-a454bd738471"
                              #uuid "2aa26e3d-e0d5-373a-a8d6-19fcf73a5e16"
                              #uuid "99cea7d8-0623-3dac-8661-32d60a1521c5"
                              #uuid "e0bb33b9-20df-33e3-85b3-bb1c1b2eb0d4"
-                             #uuid "990158d0-56bc-3e85-be21-a454bd738471"
                              #uuid "79e6c904-6b30-30a8-92ac-f646dbf937aa"
                              #uuid "a18c1cce-9ea0-3890-b126-f74e34f68986"
                              #uuid "1cc9be11-1d46-3199-86af-0bbd950d2bab"

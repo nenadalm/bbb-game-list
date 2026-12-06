@@ -21,6 +21,9 @@ jobs:
           echo "month=$(date +%Y-%m)" >> $GITHUB_OUTPUT
           echo "day=$(date +%d)" >> $GITHUB_OUTPUT
         shell: bash
+      - run: |
+          sudo apt update
+          sudo apt install --yes libavif
       - name: Create projects data
         env:
           GOOGLE_SERVICE_ACCOUNT_EMAIL: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_EMAIL }}

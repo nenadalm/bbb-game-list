@@ -12,11 +12,14 @@
 (def ^:private orb (ORB/create))
 
 (defn- create-image [url]
-  (Imgcodecs/imdecode
-   (MatOfByte.
-    (with-open [in (.openStream (java.net.URL. url))]
-      (.readAllBytes in)))
-   Imgcodecs/IMREAD_COLOR))
+  (let [img (Imgcodecs/imdecode
+             (MatOfByte.
+              (with-open [in (.openStream (java.net.URL. url))]
+                (.readAllBytes in)))
+             Imgcodecs/IMREAD_COLOR)]
+    (when (.empty img)
+      (throw (ex-info "Cannot create image." {:url url})))
+    img))
 
 (defn- grayscale [src]
   (let [gray (Mat.)]

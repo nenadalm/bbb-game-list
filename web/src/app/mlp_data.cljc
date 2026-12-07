@@ -8074,6 +8074,53 @@
                              :game/name "Foodies",
                              :com.boardgamegeek.boardgame/thumbnail
                              "https://cf.geekdo-images.com/4ckBACEWLAMUtKk1hzh8ig__small/img/dA7FUMfGGUoaJ8yKtZIdem9xa8k=/fit-in/200x150/filters:strip_icc()/pic4757834.jpg"},
+                            #uuid "77019157-27a1-3008-9fce-2ae005351ccb"
+                            {:game/id
+                             #uuid "77019157-27a1-3008-9fce-2ae005351ccb",
+                             :com.boardgamegeek.boardgame/min-players
+                             3,
+                             :com.boardgamegeek.boardgame/rating 7.3,
+                             :com.boardgamegeek.boardgame/mechanics
+                             (list #:com.boardgamegeek.mechanic{:id
+                                                                2012,
+                                                                :name
+                                                                "Auction / Bidding"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2920,
+                                                                :name
+                                                                "Auction: Sealed Bid"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2919,
+                                                                :name
+                                                                "Auction: Turn Order Until Pass"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2040,
+                                                                :name
+                                                                "Hand Management"}
+                                   #:com.boardgamegeek.mechanic{:id
+                                                                2926,
+                                                                :name
+                                                                "Selection Order Bid"}),
+                             :name "Na prodej",
+                             :com.boardgamegeek.boardgame/categories
+                             (list #:com.boardgamegeek.category{:id
+                                                                1002,
+                                                                :name
+                                                                "Card Game"}
+                                   #:com.boardgamegeek.category{:id
+                                                                1021,
+                                                                :name
+                                                                "Economic"}),
+                             :com.boardgamegeek.boardgame/max-play-time
+                             30,
+                             :com.boardgamegeek.boardgame/max-players
+                             6,
+                             :com.boardgamegeek.boardgame/min-play-time
+                             30,
+                             :com.boardgamegeek.boardgame/id "172",
+                             :game/name "For Sale",
+                             :com.boardgamegeek.boardgame/thumbnail
+                             "https://cf.geekdo-images.com/dJh9HkZC346NgPTAicJq_A__small/img/3cgW5aP-JJeKSpZMjA0NFheMnfY=/fit-in/200x150/filters:strip_icc()/pic1513085.jpg"},
                             #uuid "390a8b92-a855-31c5-8109-9468dfed0dd1"
                             {:game/id
                              #uuid "390a8b92-a855-31c5-8109-9468dfed0dd1",
@@ -24663,6 +24710,7 @@
                              #uuid "073c9fdf-a967-3878-a67c-0689c22c3131"
                              #uuid "c780fc77-3c54-330b-8cf7-2dda99d59b40"
                              #uuid "532f8c74-c965-3a8b-84a5-bffce453945f"
+                             #uuid "77019157-27a1-3008-9fce-2ae005351ccb"
                              #uuid "390a8b92-a855-31c5-8109-9468dfed0dd1"
                              #uuid "23a1091c-d773-3672-ba72-736ef2c5ed4a"
                              #uuid "d611bfb2-0345-3185-be82-54b27eaa73aa"
@@ -25385,6 +25433,7 @@
                              #uuid "648ffc7a-6dd1-39e8-a7f5-7ecb69cc4066"
                              #uuid "7b206828-146d-3340-82e3-5a3fec9830ce"
                              #uuid "c0b2ebd9-f170-3134-8825-152bbf5dc18f"
+                             #uuid "77019157-27a1-3008-9fce-2ae005351ccb"
                              #uuid "33ef9db6-536f-307e-9b5a-71695627acc0"
                              #uuid "677bd720-7b41-347d-81fb-5c8480adb50c"
                              #uuid "c05def66-4dae-3985-a598-4993db2b69a0"
@@ -26050,6 +26099,7 @@
                              #uuid "9d38a574-40f5-3eb4-b190-52d01b63513a"
                              #uuid "fb34369d-7585-3f95-a701-25cb259dbd38"
                              #uuid "7ef834ea-a616-348a-9c4d-c61db4273bd1"
+                             #uuid "77019157-27a1-3008-9fce-2ae005351ccb"
                              #uuid "390a8b92-a855-31c5-8109-9468dfed0dd1"
                              #uuid "e29fbec4-4c71-3519-8e93-582b67df86f4"
                              #uuid "7d486371-bb65-3063-b535-ceba4189d8ed"
@@ -26518,6 +26568,7 @@
                              #uuid "f7e0e453-7454-313b-8d8e-ac658002908e"
                              #uuid "88da5a7c-55fb-3d61-b996-23695022ab76"
                              #uuid "57ded919-c07c-303b-9b25-fe9cb3fa5063"
+                             #uuid "77019157-27a1-3008-9fce-2ae005351ccb"
                              #uuid "0797578b-50fd-3d76-ab5e-72bd08be95bf"
                              #uuid "439c09fa-ae97-35cb-995b-5475d8003b22"
                              #uuid "c6123576-a016-3857-9157-c3a5bbf9483e"
@@ -26871,6 +26922,7 @@
                              #uuid "9039597e-8a40-3efe-9d88-6f626e892ac5"
                              #uuid "3325caa9-0053-3e4a-a495-03ae517ddd92"
                              #uuid "073c9fdf-a967-3878-a67c-0689c22c3131"
+                             #uuid "77019157-27a1-3008-9fce-2ae005351ccb"
                              #uuid "a4736bde-e1f2-3723-a17e-fb5d320ed3d4"
                              #uuid "f8bb3d99-7327-3230-a0af-3c48c99cffa2"
                              #uuid "439c09fa-ae97-35cb-995b-5475d8003b22"
@@ -27341,6 +27393,7 @@
                              #uuid "9039597e-8a40-3efe-9d88-6f626e892ac5"
                              #uuid "9b4051d8-75f9-3bd9-8280-85bedb7631dc"
                              #uuid "532f8c74-c965-3a8b-84a5-bffce453945f"
+                             #uuid "77019157-27a1-3008-9fce-2ae005351ccb"
                              #uuid "f8bb3d99-7327-3230-a0af-3c48c99cffa2"
                              #uuid "565210d0-e2d7-3f7a-b3a6-37fdbb74b422"
                              #uuid "7d486371-bb65-3063-b535-ceba4189d8ed"

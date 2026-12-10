@@ -1,4 +1,5 @@
 (ns app.bgg
+  "https://boardgamegeek.com/wiki/page/BGG_XML_API2"
   (:require
    [clojure.java.io :as io]
    [clojure.xml]

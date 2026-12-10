@@ -16,7 +16,7 @@ clojure -T:build build
 First you need to have [cli-tools](https://clojure.org/guides/getting_started#_installation_on_linux) installed. Then run following script to put game data into data.cljs.
 
 ```shell
-clojure -X app.core/create-data
+clojure -X:opencv app.core/create-data
 ```
 
 Note that all requests are cached indefinitely and in order to redownload something, cache has to be cleared using:

@@ -145,18 +145,6 @@
   (when (< 0 (count games))
     games))
 
-(def ^:private name-fixers
-  [#(clojure.string/replace % " and " " & ")
-   #(clojure.string/replace % "’" "'")
-   #(clojure.string/replace % ":" "")
-   #(clojure.string/replace % "," "")
-   #(clojure.string/replace % "!" "")
-   #(clojure.string/replace % "–" "")])
-
-(defn- possible-names [name]
-  (let [fixed-names (into #{} (map #(% name)) name-fixers)]
-    (into [name] (disj fixed-names name))))
-
 (defn- first-result [f names]
   (first
    (into
@@ -169,7 +157,7 @@
 (defn find-games
   "Returns vector of games with keys `:id`, `:type`, `:name` or `nil` if no games found"
   [name]
-  (let [pn (possible-names name)]
+  (let [pn [name]]
     (or
      (first-result #(some-game-result (search-game-exact %)) pn)
      (first-result #(one-game-result (search-game-non-exact %) %) pn))))

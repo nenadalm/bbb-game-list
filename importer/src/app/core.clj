@@ -31,10 +31,10 @@
 (defn- enrich-game-with-ids [game]
   (if (:com.boardgamegeek.boardgame/id game)
     game
-    (let [found-games (or (some-> (:cz.zatrolene-hry.boardgame/url game)
-                                  zh/game-name
-                                  bgg/find-games)
-                          (bgg/find-games (:name game)))
+    (let [game-name (or (some-> (:cz.zatrolene-hry.boardgame/url game)
+                                zh/game-name)
+                        (:name game))
+          found-games (bgg/find-games game-name)
           ids (when found-games (mapv :id found-games))]
       (cond-> game
         ids (assoc :com.boardgamegeek.boardgame/ids ids)))))
